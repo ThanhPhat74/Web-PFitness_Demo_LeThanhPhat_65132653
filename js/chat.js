@@ -204,13 +204,9 @@
       toggleHoursBtn.classList.toggle('chat-head-btn--active', Boolean(state.chat.forceAfterHours));
     }
 
-    const order = getActiveOrder();
     if (contextEl) {
       contextEl.innerHTML =
-        '<div style="flex:1;min-width:0;"><strong>Mã đơn:</strong> <span class="mono">' + esc(order ? order.orderId : 'Chưa có') + '</span> • ' +
-        '<span>' + esc(order ? orderStatusText(order.status) : '—') + '</span></div>' +
-        '<div class="flex-row" style="gap:6px;flex-shrink:0;">' +
-          (currentRoute === 'thanh-toan' ? '<a href="#ho-tro" class="xs">Hỗ trợ &rarr;</a>' : '') +
+        '<div style="width:100%;display:flex;justify-content:flex-end;">' +
           '<button type="button" id="chat-clear-btn" class="chat-clear-btn" title="Xóa toàn bộ lịch sử trò chuyện">&#128465; Xóa lịch sử</button>' +
         '</div>';
 

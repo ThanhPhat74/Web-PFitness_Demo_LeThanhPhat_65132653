@@ -1597,7 +1597,7 @@ tbody tr:nth-child(even) {
 .chat-fab {
   position: fixed;
   right: 18px;
-  bottom: 18px;
+  bottom: 92px;
   z-index: 1000;
   display: inline-flex;
   align-items: center;
@@ -1670,11 +1670,11 @@ tbody tr:nth-child(even) {
 
 .chat-drawer {
   position: fixed;
-  right: 14px;
-  bottom: 82px;
+  right: 18px;
+  bottom: 152px;
   z-index: 1050;
   width: min(410px, calc(100vw - 28px));
-  max-height: min(640px, calc(100vh - 110px));
+  max-height: min(560px, calc(100vh - 170px));
   background: #ffffff;
   border: 2px solid var(--ink);
   border-radius: var(--radius-lg);
