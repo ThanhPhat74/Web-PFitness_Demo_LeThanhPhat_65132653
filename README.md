@@ -1,20 +1,6 @@
 # PFitness — Website Đặt lịch & Thanh toán Bảo mật PCI DSS (Demo)
 
 Bản demo responsive, ưu tiên di động bằng HTML/CSS/JavaScript thuần (100% tiếng Việt) cho trung tâm **PFitness** (Gym, Yoga, PT 1:1 — mở cửa 6:30–22:00, nghỉ Chủ nhật), với chủ đề trọng tâm: **"Phòng ngừa rủi ro rò rỉ dữ liệu thẻ của khách hàng thân thiết"**.
-
-## Cách chạy nhanh
-1. **Cách 1 (trực tiếp):** Mở tệp `index.html` bằng trình duyệt bất kỳ (Chrome, Edge, Safari, Firefox). Khung chat hỗ trợ sẵn **Trợ lý AI nội bộ PFitness**, hoặc bấm biểu tượng **⚙ AI** trên khung chat để dán **Gemini API Key / OpenAI API Key** cho AI trả lời trực tiếp.
-2. **Cách 2 (máy chủ cục bộ kèm Proxy AI cùng tên miền `/api/chat`):**
-   ```powershell
-   $env:GEMINI_API_KEY="YOUR_GEMINI_KEY"
-   node server.js
-   ```
-   Sau đó mở `http://localhost:3000`.
-3. **Chạy bộ kiểm thử tự động (11 ca kiểm thử bảo mật & nghiệp vụ):**
-   ```bash
-   node tests/verify-tests.js
-   ```
-
 ## Cấu trúc dự án
 - `index.html` — Khung giao diện 8 trang (`Trang chủ`, `Gói tập`, `Lịch trống & Đặt lịch`, `Thanh toán`, `Tài khoản hội viên`, `Tư vấn liệu trình`, `Hỗ trợ`, `Chính sách bảo mật`) + Live Chat nổi.
 - `gateway-sim.html` — Trang Cổng thanh toán mô phỏng (**MÔ PHỎNG**, không có ô nhập số thẻ, chỉ có 4 nút Thành công / Thất bại / Hủy / Đang xử lý).
